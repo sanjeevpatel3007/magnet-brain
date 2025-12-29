@@ -1,0 +1,66 @@
+:root {
+    --bg-color: #e0e5ec;
+    --text-color: #4a5568;
+    --shadow-light: #ffffff;
+    --shadow-dark: #a3b1c6;
+    --primary-color: #6366f1;
+    /* Indigo-500 */
+}
+
+.dark {
+    --bg-color: #2d3748;
+    /* Gray-800 */
+    --text-color: #e2e8f0;
+    --shadow-light: #3a475c;
+    --shadow-dark: #202733;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Neumorphic Utilities */
+.neumorphism {
+    background: var(--bg-color);
+    box-shadow: 9px 9px 16px var(--shadow-dark),
+        -9px -9px 16px var(--shadow-light);
+    border-radius: 12px;
+}
+
+.neumorphism-inset {
+    background: var(--bg-color);
+    box-shadow: inset 6px 6px 10px var(--shadow-dark),
+        inset -6px -6px 10px var(--shadow-light);
+    border-radius: 12px;
+}
+
+.neumorphism-btn {
+    background: var(--bg-color);
+    box-shadow: 6px 6px 10px var(--shadow-dark),
+        -6px -6px 10px var(--shadow-light);
+    border-radius: 50px;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.neumorphism-btn:active,
+.neumorphism-btn.active {
+    box-shadow: inset 4px 4px 8px var(--shadow-dark),
+        inset -4px -4px 8px var(--shadow-light);
+}
+
+.neumorphism-input {
+    background: var(--bg-color);
+    box-shadow: inset 4px 4px 8px var(--shadow-dark),
+        inset -4px -4px 8px var(--shadow-light);
+    border-radius: 12px;
+    border: 1px solid transparent;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.neumorphism-input:focus {
+    border-color: var(--primary-color);
+}
