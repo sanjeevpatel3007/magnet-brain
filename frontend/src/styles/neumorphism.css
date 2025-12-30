@@ -1,18 +1,22 @@
 :root {
-    --bg-color: #e0e5ec;
+    --bg-color: #eef2f5;
+    /* Slightly cooler light gray */
     --text-color: #4a5568;
     --shadow-light: #ffffff;
-    --shadow-dark: #a3b1c6;
+    --shadow-dark: #cbd5e0;
+    /* Darker shadow for light mode depth */
     --primary-color: #6366f1;
-    /* Indigo-500 */
 }
 
 .dark {
-    --bg-color: #2d3748;
-    /* Gray-800 */
-    --text-color: #e2e8f0;
-    --shadow-light: #3a475c;
-    --shadow-dark: #202733;
+    --bg-color: #1e293b;
+    /* Slate-800 for better depth than flat gray */
+    --text-color: #f1f5f9;
+    /* Slate-100 */
+    --shadow-light: #2d3e56;
+    /* Lighter highlight */
+    --shadow-dark: #111827;
+    /* Deep shadow */
 }
 
 body {
@@ -24,37 +28,40 @@ body {
 /* Neumorphic Utilities */
 .neumorphism {
     background: var(--bg-color);
-    box-shadow: 9px 9px 16px var(--shadow-dark),
-        -9px -9px 16px var(--shadow-light);
-    border-radius: 12px;
+    box-shadow: 6px 6px 12px var(--shadow-dark),
+        -6px -6px 12px var(--shadow-light);
+    border-radius: 16px;
+    /* Slightly more rounded */
 }
 
 .neumorphism-inset {
     background: var(--bg-color);
-    box-shadow: inset 6px 6px 10px var(--shadow-dark),
-        inset -6px -6px 10px var(--shadow-light);
+    box-shadow: inset 5px 5px 10px var(--shadow-dark),
+        inset -5px -5px 10px var(--shadow-light);
     border-radius: 12px;
 }
 
 .neumorphism-btn {
     background: var(--bg-color);
-    box-shadow: 6px 6px 10px var(--shadow-dark),
-        -6px -6px 10px var(--shadow-light);
+    box-shadow: 5px 5px 10px var(--shadow-dark),
+        -5px -5px 10px var(--shadow-light);
     border-radius: 50px;
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    /* Subtle border for definition */
     transition: all 0.2s ease;
 }
 
 .neumorphism-btn:active,
 .neumorphism-btn.active {
-    box-shadow: inset 4px 4px 8px var(--shadow-dark),
-        inset -4px -4px 8px var(--shadow-light);
+    box-shadow: inset 3px 3px 6px var(--shadow-dark),
+        inset -3px -3px 6px var(--shadow-light);
+    transform: translateY(1px);
 }
 
 .neumorphism-input {
     background: var(--bg-color);
-    box-shadow: inset 4px 4px 8px var(--shadow-dark),
-        inset -4px -4px 8px var(--shadow-light);
+    box-shadow: inset 3px 3px 6px var(--shadow-dark),
+        inset -3px -3px 6px var(--shadow-light);
     border-radius: 12px;
     border: 1px solid transparent;
     outline: none;
@@ -62,5 +69,7 @@ body {
 }
 
 .neumorphism-input:focus {
+    box-shadow: inset 4px 4px 8px var(--shadow-dark),
+        inset -4px -4px 8px var(--shadow-light);
     border-color: var(--primary-color);
 }
